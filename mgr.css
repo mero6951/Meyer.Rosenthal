@@ -1,4 +1,19 @@
+html {
+    background-color: black;
+    overscroll-behavior: none;
+}
 
+body {
+    background-color: white;
+}
+
+.projectsPage {
+    flex-shrink: 0;
+}
+
+footer {
+    flex-shrink: 0;
+}
 
 body {
     margin: 0;
