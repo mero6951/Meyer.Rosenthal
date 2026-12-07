@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  
+
     <link rel="stylesheet" href="mgr.css">
     <title>Projects</title>
 </head>
 <body>
-    
+
     <nav class="navigation">
         <span class="navN"><strong>Meyer Rosenthal</strong></span>
         <ul>
@@ -19,129 +19,145 @@
         </ul>
     </nav>
 
-    <div class="projectContainer">
+    <a href="#" class="backLink" id="backLink">Back to projects ✕</a>
 
-        <div class="project">
-            <div class="projectPhoto" id="boot">
-                <img src="projects/boot/boot1.PNG" alt="Profile" class="projImg">
-                <img src="projects/boot/boot2.PNG" alt="Profile" class="projImg">
-                <img src="projects/boot/boot 3.PNG" alt="Profile" class="projImg">
+    <main class="projectsPage" id="projectsPage">
+
+        <!-- Built by JS from the data blocks below -->
+        <ul class="projectList" id="projectList"></ul>
+        <div class="listPreview" id="listPreview"><img src="" alt=""></div>
+
+        <!-- Open project view, filled by JS -->
+        <section class="projectDetail" id="projectDetail">
+            <h2 class="detailTitle"></h2>
+            <div class="detailBody">
+                <div class="detailText"></div>
+                <div class="detailCarousel">
+                    <div class="detailImages"></div>
                     <button class="prev">&#8592;</button>
                     <button class="next">&#8594;</button>
+                </div>
             </div>
-            <div class="projectText">
-                <h2>Cardboard Ski Boot</h2>
-                <p>Made for a Materials Studies and Practice project, we were tasked to make an accurate model shoe using exclusively cardboard and glue. With my interest in the outdoor industry, I created a copy of my ski boot. Featuring working straps and an adjustable tongue, the shoe is full scale and wearable. </p>
-            </div>
+        </section>
+
+    </main>
+
+    <!-- PROJECT DATA (hidden). First img = list preview. -->
+
+
+     <div id="projectData" hidden>
+
+    <article class="projectData">
+        <h2>Upcycled Camping Slippers</h2>
+        <div class="projectImages">
+            <img src="projects/Slipper/boot_side.JPG" alt="Camp Slipper">
+            <img src="projects/Slipper/boot_bottom.jpg" alt="Camp Slipper">
+            <img src="projects/Slipper/boot_top.JPG" alt="Camp Slipper">
+            <img src="projects/Slipper/boot_skiing.PNG" alt="Camp Slipper">
+            <img src="projects/Slipper/Boot_plan.PNG" alt="Camp Slipper">
+            <img src="projects/Slipper/boot_rubber.PNG" alt="Camp Slipper">
+         </div>
+        <div class="projectDesc">
+            <p>Made for a Materials Studies and Practice project, we were tasked to make an accurate model shoe using exclusively cardboard and glue. With my interest in the outdoor industry, I created a copy of my ski boot. Featuring working straps and an adjustable tongue, the shoe is full scale and wearable.</p>
         </div>
+    </article>
 
 
-        <div class="project">
-            <div class="projectPhoto" id="lamp">
-                <img src="projects/lamp/p1.JPG" alt="Profile" class="projImg">
-                <img src="projects/lamp/p2.JPG" alt="Profile" class="projImg">
-                <img src="projects/lamp/p3.JPG" alt="Profile" class="projImg">
-                <img src="projects/lamp/a1.png" alt="Profile" class="projImg">
-                <img src="projects/lamp/a2.png" alt="Profile" class="projImg">
-                <img src="projects/lamp/a3.png" alt="Profile" class="projImg">
-                <img src="projects/lamp/sketch.png" alt="Profile" class="projImg">
-                <img src="projects/lamp/frame.JPG" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
+
+    <div id="projectData" hidden>
+
+        <article class="projectData">
+            <h2>Cardboard Ski Boot</h2>
+            <div class="projectImages">
+                <img src="projects/boot/boot1.PNG" alt="Cardboard ski boot">
+                <img src="projects/boot/boot2.PNG" alt="Cardboard ski boot">
+                <img src="projects/boot/boot 3.PNG" alt="Cardboard ski boot">
             </div>
-            <div class="projectText">
-                <h2>Snowbird Arial Tram Light Fixture</h2>
+            <div class="projectDesc">
+                <p>Made for a Materials Studies and Practice project, we were tasked to make an accurate model shoe using exclusively cardboard and glue. With my interest in the outdoor industry, I created a copy of my ski boot. Featuring working straps and an adjustable tongue, the shoe is full scale and wearable.</p>
+            </div>
+        </article>
+
+
+        <article class="projectData">
+            <h2>Triathlon Gear Organizer</h2>
+            <div class="projectImages">
+                <img src="projects/Tri_Shelf/tri1.jpg" alt="Tri Organizer">
+                <img src="projects/Tri_Shelf/tri_front.jpg" alt="Tri Organizer">
+                <img src="projects/Tri_Shelf/tri_hooks.JPG" alt="Tri Organizer">
+                <img src="projects/Tri_Shelf/tri2.jpg" alt="Tri Organizer">
+                <img src="projects/Tri_Shelf/tri3.jpg" alt="Tri Organizer">
+            </div>
+            <div class="projectDesc">
+                <p>Designed specifically for triathlon equipment, this unique shelf stores everything from my bicycle to sunglasses and fuel. The design includes four hooks to hand items underneath, two shelving locations, and a removable central rod that can be extended and used as a clothes hangar, bike storage, or additional hooks for any additional gear. I designed and built the unit myself, and actively use it as my storage solution. </p>
+            </div>
+        </article>
+
+
+        <article class="projectData">
+            <h2>Snowbird Arial Tram Light Fixture</h2>
+            <div class="projectImages">
+                <img src="projects/lamp/p1.JPG" alt="Tram light fixture">
+                <img src="projects/lamp/p2.JPG" alt="Tram light fixture">
+                <img src="projects/lamp/p3.JPG" alt="Tram light fixture">
+                <img src="projects/lamp/a1.png" alt="Tram light fixture">
+                <img src="projects/lamp/a2.png" alt="Tram light fixture">
+                <img src="projects/lamp/a3.png" alt="Tram light fixture">
+                <img src="projects/lamp/sketch.png" alt="Tram light fixture sketch">
+                <img src="projects/lamp/frame.JPG" alt="Tram light fixture frame">
+            </div>
+            <div class="projectDesc">
                 <p>Tasked to create a lazer cut enclosure for a given lightbulb, I designed my shade as the Tram for my favorite ski area, Snowbird. CAD designed in Onshape, the structure is held together souley through fitting slots, no glue or adhesives used. The material is cardboard and lazer cut.</p>
             </div>
-        </div>
+        </article>
 
-
-        <div class="project">
-            <div class="projectPhoto" id="ruo">
-                <img src="projects/ruo/ruo1.png" alt="Profile" class="projImg">
-                <img src="projects/ruo/ruo2.JPG" alt="Profile" class="projImg">
-                <img src="projects/ruo/ruo3.JPG" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
+        <article class="projectData">
+            <h2>RUO: Music Player</h2>
+            <div class="projectImages">
+                <img src="projects/ruo/ruo1.png" alt="RUO music player">
+                <img src="projects/ruo/ruo2.JPG" alt="RUO music player">
+                <img src="projects/ruo/ruo3.JPG" alt="RUO music player">
             </div>
-            <div class="projectText">
-                <h2>RUO: Music Player</h2>
+            <div class="projectDesc">
                 <p>Designed in a group for an Arduino and electronics class, RUO is an interactive sound system and decorative statement piece built to bring physicality back to music listening. Its defining feature is a rotating magnetic interface: twisting the bottom-right cylinder uses internal magnets and cams to rotate the screen into view and power the device on. The remaining controls are wired to a hidden Arduino that reads local audio files and communicates with Processing to handle playback. <br><em><strong>View full documentation <a href="https://sites.google.com/colorado.edu/ruo/home?authuser=1">HERE</a></strong></em></p>
             </div>
-        </div>
-
-        <div class="project">
-            <div class="projectPhoto" id="poster">
-                <img src="projects/poster/poster1.png" alt="Profile" class="projImg">
-                <img src="projects/poster/poster2.png" alt="Profile" class="projImg">
-                <img src="projects/poster/sp1.JPEG" alt="Profile" class="projImg">
-                <img src="projects/poster/sp2.JPEG" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
-            </div>
-            <div class="projectText">
-                <h2>Colorado Symphony Poster</h2>
-                <p>Project parameters: Design a 10"×16" folded mailer poster for the Colorado Symphony that works as both an expressive, abstract poster on one side and a clear, structured season schedule on the other, using only two typefaces, three spot colors, geometric elements, and no photos. I went with an abstract Colorado sunrise over the mountains, letting the geometry and limited color palette do the heavy lifting.<br><em><strong>View in detail <a href="https://drive.google.com/file/d/1UP1Y2WDRRUz_9GtVyp9y7mVa0eHKn_4_/view">HERE</a></strong></em></p>
-            </div>
-        </div>
-
-        <div class="project">
-            <div class="projectPhoto">
-                <img src="projects/tote/tote.jpg" alt="Profile" class="projImg">
-                <img src="projects/tote/tote_detail1.JPG" alt="Profile" class="projImg">
-                <img src="projects/tote/tote_detail2.JPG" alt="Profile" class="projImg">
-                <img src="projects/tote/tote_detail3.JPG" alt="Profile" class="projImg">
-                <img src="projects/tote/tote_detail4.JPG" alt="Profile" class="projImg">
-                <img src="projects/tote/tote design.png" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
-            </div>
-            <div class="projectText">
-                <h2>Mountain Themed Tote Bag</h2>
-                <p>A hand-sewn tote bag, personally designed and constructed for a Materials Studies project exploring sewing techniques and textile construction. It features a built-in phone pocket for everyday functionality.</p>
-            </div>
-        </div>
-
-        <div class="project">
-            <div class="projectPhoto" id="bhf">
-                <img src="projects/BHF/bhf.png" alt="Profile" class="projImg">
-            </div>
-            <div class="projectText">
-                <h2>Boulder Hike Finder</h2>
-                <p>Designed for Computational Foundations 2 final project implementing binary search tree algorithms: Boulder is one of the premiere cities for hiking, with an estimated 170+ hikes in the greater county area alone, making an impressive 300+ miles of trails to explore. For people looking to hike, that number can be overwhelming. Boulder Hike Finder implements Binary Search Trees to rank different attributes, such as elevation, distance, and rating, to help users find the perfect hike fit for them. <br><em><strong>View website <a href="https://mero6951.github.io/Hike_Finder/index.html">HERE</a></strong></em></p>
-            </div>
-        </div>
-                
-        <div class="project">
-            <div class="projectPhoto">
-                <img src="projects/volume/web1.png" alt="Profile" class="projImg">
-                <img src="projects/volume/web2.png" alt="Profile" class="projImg">
-                <img src="projects/volume/web3.png" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
-            </div>
-            <div class="projectText">
-                <h2>Bad Volume Design</h2>
-                <p>Design challenge requiring the creation of an intentionally frustrating volume control interface built in Java. My design requires users drag and drop post it notes to cover a speaker, leaning into the most tedious interaction I could think of. The volume is calculated by measuring how much each square overlaps the speaker, using randomly sized squares to add to the difficulty.<br><em><strong>View website <a href="https://mero6951.github.io/Final/final.html">HERE</a></strong></em></p>
-            </div>
-        </div>
+        </article>
         
 
-
-
-                <div class="project">
-            <div class="projectPhoto" id="ANTH">
-                <img src="projects/anth/anth1.PNG" alt="Profile" class="projImg">
-                <img src="projects/anth/anth2.PNG" alt="Profile" class="projImg">
-                <img src="projects/anth/anth3.PNG" alt="Profile" class="projImg">
-                <img src="projects/anth/anth4.PNG" alt="Profile" class="projImg">
-                <img src="projects/anth/anth5.PNG" alt="Profile" class="projImg">
-                <img src="projects/anth/anth6.PNG" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
+        <article class="projectData">
+            <h2>Colorado Symphony Poster</h2>
+            <div class="projectImages">
+                <img src="projects/poster/poster1.png" alt="Colorado Symphony poster">
+                <img src="projects/poster/poster2.png" alt="Colorado Symphony poster">
+                <img src="projects/poster/sp1.JPEG" alt="Colorado Symphony poster">
+                <img src="projects/poster/sp2.JPEG" alt="Colorado Symphony poster">
             </div>
-            <div class="projectText">
-                <h2>All-Night Treasure Hunt</h2>
+            <div class="projectDesc">
+                <p>Project parameters: Design a 10"×16" folded mailer poster for the Colorado Symphony that works as both an expressive, abstract poster on one side and a clear, structured season schedule on the other, using only two typefaces, three spot colors, geometric elements, and no photos. I went with an abstract Colorado sunrise over the mountains, letting the geometry and limited color palette do the heavy lifting.<br><em><strong>View in detail <a href="https://drive.google.com/file/d/1UP1Y2WDRRUz_9GtVyp9y7mVa0eHKn_4_/view">HERE</a></strong></em></p>
+            </div>
+        </article>
+
+        <article class="projectData">
+            <h2>Boulder Hike Finder</h2>
+            <div class="projectImages">
+                <img src="projects/BHF/bhf.png" alt="Boulder Hike Finder website">
+            </div>
+            <div class="projectDesc">
+                <p>These comfortable and durable boot-slippers are made from 100% re-used material. The core of the project was repurposing old bike tubes into a weaved material that could be the pattern for my project. The other upcycled materials were the stuffing and sole from a popped sleeping pad, water resistant fabric from a ripped raincoat, and felt from leftover projects.<br><br>The difficult part was designing a pattern for footwear and making sure every material came from a place where it would otherwise end up in a landfill. The final product is a cushiony and warm boot that is impermeable to the rocks and wetness of nature.</p>
+            </div>
+        </article>
+
+        <article class="projectData">
+            <h2>All-Night Treasure Hunt</h2>
+            <div class="projectImages">
+                <img src="projects/anth/anth1.PNG" alt="All-Night Treasure Hunt">
+                <img src="projects/anth/anth2.PNG" alt="All-Night Treasure Hunt">
+                <img src="projects/anth/anth3.PNG" alt="All-Night Treasure Hunt">
+                <img src="projects/anth/anth4.PNG" alt="All-Night Treasure Hunt">
+                <img src="projects/anth/anth5.PNG" alt="All-Night Treasure Hunt">
+                <img src="projects/anth/anth6.PNG" alt="All-Night Treasure Hunt">
+            </div>
+            <div class="projectDesc">
                 <p>The All-Night Treasure Hunt is an immersive, real-world activity spanning eight hours, from 10pm to 6am. Over this time, a team of 30+ participants work through clues and follow a narrative from location to location, often uncovering an elaborate plot and confronting a villain. The event runs on back-to-back nights so that two teams can compete for the fastest time. Producing it requires roughly two months of planning, physical construction, and coordination of logistics and timing, along with managing a crew of 12+ people. I have been responsible for writing and running three separate events across three years; an experience that has taught me an immense amount about responsibility, team leadership, and problem-solving. It has also allowed for remarkably creative builds and projects. Some of my favorites include:</p>
                 <ul>
                     <li>Three unique escape rooms, encompassing both the design of in-room clues and construction of the rooms themselves (one year even featured a hand-dug tunnel system for teams to navigate)</li>
@@ -152,35 +168,42 @@
                     <li>Makeup and costume design</li>
                 </ul>
             </div>
-        </div>
+        </article>
 
 
-        <div class="project">
-            <div class="projectPhoto" id="pp">
-                <img src="projects/paper/deepInTheMtns.PNG" alt="Profile" class="projImg">
-                <img src="projects/paper/detail2.JPG" alt="Profile" class="projImg">
-                <img src="projects/paper/paper_process1.JPG" alt="Profile" class="projImg">
-                <img src="projects/paper/paper_process2.JPG" alt="Profile" class="projImg">
-                    <button class="prev">&#8592;</button>
-                    <button class="next">&#8594;</button>
+        <article class="projectData">
+            <h2>Mountain Themed Tote Bag</h2>
+            <div class="projectImages">
+                <img src="projects/tote/tote.jpg" alt="Mountain themed tote bag">
+                <img src="projects/tote/tote_detail1.JPG" alt="Tote bag detail">
+                <img src="projects/tote/tote_detail2.JPG" alt="Tote bag detail">
+                <img src="projects/tote/tote_detail3.JPG" alt="Tote bag detail">
+                <img src="projects/tote/tote_detail4.JPG" alt="Tote bag detail">
+                <img src="projects/tote/tote design.png" alt="Tote bag design">
             </div>
-            <div class="projectText">
-                <h2>Paper Press Wall Art</h2>
+            <div class="projectDesc">
+                <p>A hand-sewn tote bag, personally designed and constructed for a Materials Studies project exploring sewing techniques and textile construction. It features a built-in phone pocket for everyday functionality.</p>
+            </div>
+        </article>
+
+
+        <article class="projectData">
+            <h2>Paper Press Wall Art</h2>
+            <div class="projectImages">
+                <img src="projects/paper/deepInTheMtns.PNG" alt="Paper press wall art">
+                <img src="projects/paper/detail2.JPG" alt="Paper press wall art detail">
+                <img src="projects/paper/paper_process1.JPG" alt="Paper press process">
+                <img src="projects/paper/paper_process2.JPG" alt="Paper press process">
+            </div>
+            <div class="projectDesc">
                 <p>Made through a process of shredding, soaking, and pressing recycled paper into a new shape. This project combines the creation of paper with scrapbooking to create an outdoors art piece for the wall.</p>
             </div>
-        </div>
-
+        </article>
 
     </div>
 
-    
-
-
-
-
-
     <footer>
-         <p id="subtext"><strong id="name">Meyer Rosenthal</strong> <br>University of Colorado Boulder <br>College of Engineering, Creative Technology and Design (Major)</p>
+        <p id="subtext"><strong id="name">Meyer Rosenthal</strong> <br>University of Colorado Boulder <br>College of Engineering, Creative Technology and Design (Major)</p>
         <div class="logos">
             <a href="mailto:meyer@rosenthalhome.net" target="_blank"><i class="fa-solid fa-envelope"></i></a>
             <a href="https://www.linkedin.com/in/meyer-rosenthal-73809a337/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
@@ -189,19 +212,6 @@
         </div>
     </footer>
 
+    <script src="carousel.js"></script>
 </body>
-<script src="carousel.js"></script>
 </html>
-
-
-<!--
-       <div class="project">
-            <div class="projectPhoto">
-                <img src="images/profile.jpg" alt="Profile" class="projImg">
-            </div>
-            <div class="projectText">
-                <h2>Colorado Symphony Poster</h2>
-                <p>Project parameters: Design a 10"×16" folded mailer poster for the Colorado Symphony that works as both an expressive, abstract poster on one side and a clear, structured season schedule on the other, using only two typefaces, three spot colors, geometric elements, and no photos. I went with an abstract Colorado sunrise over the mountains, letting the geometry and limited color palette do the heavy lifting.</p>
-            </div>
-        </div>
--->
